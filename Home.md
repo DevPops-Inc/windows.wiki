@@ -1,3 +1,3 @@
 I documented confirmed solutions for Windows here.  
 
-![Slack](https://user-images.githubusercontent.com/66754143/182219006-d784cde7-c87b-41ce-be2d-99a70d32e44b.JPG)
+![Viccy_Commission](https://user-images.githubusercontent.com/66754143/189486986-320cc5af-3194-474c-98e6-047e937132d7.png)
