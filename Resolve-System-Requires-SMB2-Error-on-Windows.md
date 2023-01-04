@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/188520892-a17c3d70-3b24-4303-96b2-801dc47981e9.png)
 
 
-•	Type `Get-SmbServerConfiguration | Select EnableSMB2Protocol` and press “Enter” key to get current SMB2 protocol configuration.  
+•	Type `Get-SmbServerConfiguration | Select EnableSMB2Protocol` and press <kbd>Enter</kbd> key to get current SMB2 protocol configuration.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/188520907-a1b60d74-3315-4682-bcce-ed83ddbcfd1a.png)
 
@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/188520931-9a73bab7-c644-44a9-934e-df7b0c15a1bb.png)
 
 
-•	Press the Windows key again, type “windows features” in the search box, and select “Open.”  
+•	Press the <kbd>Windows</kbd> key again, type “windows features” in the search box, and select “Open.”  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/188520951-3d515bd3-70b2-4744-95fc-033f9a9e3781.png)
 
@@ -38,7 +38,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/188520977-31ff01a5-e908-4ef6-b0a7-43c61774891f.png)
 
 
-•	Press Windows and “R” keys to launch Run, type the pathway to your desired network share in the “Open” box, and select “OK.”  
+•	Press <kbd>Windows</kbd> and <kbd>R</kbd> keys to launch Run, type the pathway to your desired network share in the “Open” box, and select “OK.”  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/188520984-9f3d656f-0e0f-4be4-a032-5ff881015de9.png)
 
