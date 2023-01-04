@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/188520888-9c42cebf-3fd8-46eb-8ae3-320a369e80e6.png)
 
 
-•	Press the Windows key, type “powershell” in the search box, and select “Run as Administrator.”  
+•	Press the <kbd>Windows</kbd> key, type “powershell” in the search box, and select “Run as Administrator.”  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/188520892-a17c3d70-3b24-4303-96b2-801dc47981e9.png)
 
