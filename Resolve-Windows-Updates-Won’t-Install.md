@@ -1,4 +1,4 @@
-•	Press the <kbd>Windows</kbd> and <kbd>R</kbd> key, type “services.msc” into the search box, then select “OK.”  
+•	Press the <kbd>Windows</kbd> and <kbd>R</kbd> keys, type “services.msc” into the search box, then select “OK.”  
 •	
 <img width="347" alt="image" src="https://user-images.githubusercontent.com/66754143/192153594-4fadeb50-e9f7-44da-9b22-87ed561e6bb0.png">
 
