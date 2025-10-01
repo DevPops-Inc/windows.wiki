@@ -1,4 +1,3 @@
 I documented confirmed solutions for Windows here.  
 
-![GitHub Dr Vic](https://github.com/VicPhanDevOps/windows/assets/66754143/6f883d26-8ec7-43f3-93e6-b905cca32237)
-
+<img width="400" height="600" alt="Dr Viccio" src="https://github.com/user-attachments/assets/ecfdbef5-c169-4a1d-80fb-6f9b258e3b7f" />
